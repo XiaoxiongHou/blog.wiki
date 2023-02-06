@@ -1,4 +1,4 @@
-_官方文档地址：_
+_官方文档地址：https://git-scm.com/docs_
 
 # rebase变基
 ## 常用句式1
